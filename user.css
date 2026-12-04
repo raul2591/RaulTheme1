@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&display=swap');
+
+/* ===== FUNDAL NEGRU ===== */
+.Root__top-container, .Root__globalNav, .Root__nav-bar, .Root__nav-bar > *,
+.Root__right-sidebar, .Root__right-sidebar aside, .Root__now-playing-bar {
+  background: #000 !important;
+}
+
+/* ===== PANOUL PRINCIPAL ===== */
+.Root__main-view {
+  border-radius: 18px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 30% -10%, #2a2a2a 0%, #0a0a0a 45%) !important;
+}
+.main-home-homeHeader, .main-entityHeader-backgroundColor, .main-actionBarBackground-background {
+  background: transparent !important;
+}
+
+/* ===== TITLURI ===== */
+.main-view-container h2 {
+  font-family: 'Unbounded', sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 24px !important;
+  width: fit-content;
+  background: linear-gradient(90deg, #fff 40%, #777 75%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.main-view-container h2 a {
+  font: inherit !important;
+  background: inherit;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== COPERTI ===== */
+.main-image-image, .main-cardImage-image { border-radius: 8px !important; }
+.main-card-card { background: transparent !important; }
+.main-card-card:hover { background: #1c1c1c !important; }
+
+/* ===== BIBLIOTECA SI CAUTARE ===== */
+.main-yourLibraryX-listItem [role="group"]:hover {
+  background: #1c1c1c !important;
+  border-radius: 10px;
+}
+form[role="search"] input {
+  background: #101010 !important;
+  border: 1px solid #262626 !important;
+}
+form[role="search"] input:focus { border-color: #fff !important; }
+
+/* ===== PLAYER ===== */
+[data-testid="control-button-playpause"],
+[data-testid="control-button-playpause"] > span {
+  background: #fff !important;
+  color: #000 !important;
+  border-radius: 50% !important;
+}
+.Root__now-playing-bar .playback-bar, .Root__now-playing-bar .volume-bar { --text-base: #fff !important; }
+.Root__now-playing-bar .playback-bar *, .Root__now-playing-bar .volume-bar * { --fg-color: #fff !important; }
+.Root__now-playing-bar {
+  border: 1px solid #262626;
+  border-radius: 16px;
+  padding: 0 8px;
+}
+
+/* ===== RECLAMA DE SUS ===== */
+[class*="hpto" i], [data-testid*="hpto" i], .main-home-content section[data-testid*="ad" i] {
+  display: none !important;
+}
+
+/* ===== BUTOANE ALL / MUSIC / PODCASTS ===== */
+.main-home-filterChipsSection button[aria-checked="true"] span {
+  background: #fff !important;
+  color: #000 !important;
+}
+
+/* ===== CARDURILE DIN DREAPTA ===== */
+.main-nowPlayingView-lyricsContent, .main-nowPlayingView-section {
+  background: #141414 !important;
+  border-radius: 14px;
+}
+
+/* ===== SCROLLBAR ===== */
+.os-scrollbar-handle { background: #ffffff44 !important; }
+
+/* ===== SETARI ===== */
+.x-settings-container { max-width: 800px; }
+.x-settings-section {
+  background: #141414 !important;
+  border-radius: 14px;
+  padding: 18px !important;
+  margin-bottom: 18px;
+}
+.x-settings-container h2 {
+  font-family: inherit !important;
+  font-size: 16px !important;
+  background: none;
+  -webkit-text-fill-color: #fff;
+}
+.x-settings-secondColumn button {
+  background: #262626 !important;
+  border: none !important;
+  border-radius: 10px !important;
+  color: #fff !important;
+}
+.x-toggle-input:checked ~ .x-toggle-indicatorWrapper { background: #8a8a8a !important; }
+
+/* ===== MENIURI SI FERESTRE ===== */
+.main-contextMenu-menu {
+  background: #121212 !important;
+  border: 1px solid #262626;
+  border-radius: 14px !important;
+  padding: 6px !important;
+}
+.main-contextMenu-menuItemButton:hover {
+  background: #222 !important;
+  border-radius: 8px;
+}
+.GenericModal { background: #121212 !important; border-radius: 18px !important; }
+.GenericModal__overlay { backdrop-filter: blur(8px); }
